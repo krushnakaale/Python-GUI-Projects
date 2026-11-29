@@ -14,6 +14,13 @@
 
 ---
 
+## Source-Based UI Preview
+
+![Reconstructed application interface](source-preview.svg)
+
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+
+
 Project 02 in **Python Basic Projects**, built by **Krushna Kale**. Guess the secret number before you run out of attempts. The Kivy desktop app gives you a higher or lower hint after each incorrect guess.
 
 ## Actual Output — GUI Screenshots
