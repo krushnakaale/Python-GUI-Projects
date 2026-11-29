@@ -16,30 +16,12 @@
 
 ## Source-Based UI Preview
 
-![Reconstructed application interface](source-preview.svg)
+<img src="source-preview.svg" alt="Reconstructed application interface" width="340">
 
-*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate.*
 
 
 A minimal cross-platform clock with world time, stopwatch, laps, countdown and persistent theme settings. Timer feedback is visual; background alarms are not supported.
-
-## Actual Output — GUI Screenshots
-
-### Clock
-
-![Clock showing India time and the date in dark mode](screenshots/clock.png)
-
-### World clock
-
-![World clock showing India, London, New York, Tokyo, and Dubai in light mode](screenshots/world-clock.png)
-
-### Stopwatch
-
-![Stopwatch showing elapsed time and a recorded lap](screenshots/stopwatch.png)
-
-### Countdown timer
-
-![A 30-second countdown in progress](screenshots/timer.png)
 
 ## Windows
 
