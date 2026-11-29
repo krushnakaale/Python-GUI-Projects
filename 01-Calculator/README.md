@@ -16,20 +16,12 @@
 
 ## Source-Based UI Preview
 
-![Reconstructed application interface](source-preview.svg)
+<img src="source-preview.svg" alt="Reconstructed application interface" width="340">
 
-*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate.*
 
 
 A graphical calculator built with **Python and Kivy**. It evaluates arithmetic expressions, supports mouse, touch, and desktop keyboard input, and keeps a scrollable history for the current session. This is the first project in the [Python Basic Projects collection](../README.md).
-
-## Actual Output — GUI Screenshots
-
-The screenshots were captured from the Kivy app running on Windows.
-
-| Calculator keypad                                                                   | Calculation history                                                                  |
-| ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| ![Calculator displaying 24 after evaluating 12 + 3 × 4](screenshots/calculator.png) | ![History panel showing the most recent calculations first](screenshots/history.png) |
 
 ## Features
 
