@@ -13,6 +13,13 @@
 
 ---
 
+## Source-Based UI Preview
+
+![Reconstructed application interface](source-preview.svg)
+
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+
+
 Project 09 | Python Basic Projects
 
 A clean, offline Kivy application for converting units across eight categories. Conversion logic is independent of the interface and covered by automated tests.
