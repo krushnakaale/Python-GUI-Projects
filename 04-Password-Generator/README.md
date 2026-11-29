@@ -14,6 +14,13 @@
 
 ---
 
+## Source-Based UI Preview
+
+![Reconstructed application interface](source-preview.svg)
+
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+
+
 A clean cross-platform password generator built with Python and Kivy. Uses the standard-library `secrets` module, configurable character groups, length, ambiguous-character filtering, and clipboard copying. The strength label is a simple heuristic, not a security guarantee. No passwords are written to disk by the app; OS clipboard history may retain copied values.
 
 ## Actual Output — GUI Screenshots
