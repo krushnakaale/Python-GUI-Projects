@@ -12,6 +12,13 @@
 </div>
 
 ---
+
+## Source-Based UI Preview
+
+![Reconstructed application interface](source-preview.svg)
+
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+
 Offline QR generator with a clean Kivy interface. Supports text, URLs, email, phone and Wi-Fi, dark custom colors, image sizes and error correction. Generate then preview and export PNG. Wi-Fi QR codes contain credentials; share only with intended recipients. No history is stored.
 
 ## Actual Output — Generated QR Images
