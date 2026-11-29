@@ -14,6 +14,13 @@
 
 ---
 
+## Source-Based UI Preview
+
+![Reconstructed application interface](source-preview.svg)
+
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+
+
 A cross-platform Python/Kivy quiz with 15 questions across three categories, randomized question order, 20-second timer, feedback, accuracy and local best scores.
 
 ## Actual Output — GUI Screenshots
