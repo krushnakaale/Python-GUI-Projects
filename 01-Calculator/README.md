@@ -1,8 +1,22 @@
-# Project 01 — Python Calculator
+<div align="center">
+
+# Calculator
+
+### Python Basic Projects · Project 01
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/01-Calculator)
+
+**Developed by Krushna Kale**
+
+</div>
+
+---
 
 A graphical calculator built with **Python and Kivy**. It evaluates arithmetic expressions, supports mouse, touch, and desktop keyboard input, and keeps a scrollable history for the current session. This is the first project in the [Python Basic Projects collection](../README.md).
 
-## Screenshots
+## Actual Output — GUI Screenshots
 
 The screenshots were captured from the Kivy app running on Windows.
 
@@ -92,32 +106,19 @@ The unit tests exercise arithmetic and error handling without launching Kivy. Ru
 | [builds/](builds/)                         | Local output folders for Windows and Android                    |
 | [screenshots/](screenshots/)               | App screenshots shown above                                     |
 
-## 👨‍💻 About the Developer
+## About the Developer
 
-### Krushna Kale | Python Developer & Tech Enthusiast
+**Krushna Kale — Software Developer & Technology Enthusiast**
 
-Hi, I'm **Krushna Kale**, a passionate developer with a strong interest in **Python Programming, Software Development, Automation, AI, and Cybersecurity**.
+I developed this calculator application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 
-I enjoy turning ideas into practical applications, solving real-world problems, and exploring new technologies.
+<div align="center">
 
-Through my **Python Basic Projects** collection, I aim to strengthen my programming skills, build clean and efficient applications, and share my learning journey with the developer community.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krushnakaale)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krushnakaale/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/krushnakaale/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white)](https://krushnakaale.vercel.app/)
 
-I believe great developers are made through **consistent learning, hands-on practice, and creative problem-solving**.
+**Learn · Build · Improve**
 
-🚀 **My Mission:** To keep learning, build meaningful projects, and grow as a skilled software developer.
-
-💡 **My Philosophy:** _Learn. Build. Innovate. Repeat._
-
-### 🌐 Connect With Me
-
-- 💻 **GitHub:** [github.com/krushnakaale](https://github.com/krushnakaale)
-- 💼 **LinkedIn:** [linkedin.com/in/krushnakaale](https://www.linkedin.com/in/krushnakaale/)
-- 📸 **Instagram:** [instagram.com/krushnakaale](https://www.instagram.com/krushna_kaale/)
-
----
-
-⭐ **Found this project useful? Give the repository a star!**
-
-_Built with dedication, curiosity, and a passion for technology._
-
-**© 2026 Krushna Kale**
+</div>
