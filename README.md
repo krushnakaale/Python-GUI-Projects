@@ -1,6 +1,6 @@
 <div align="center">
 
-# Python Basic Projects
+# Python GUI Projects
 
 ### 30-Project Learning Series · 9 Projects Available
 
@@ -12,7 +12,7 @@
 [![Goal](https://img.shields.io/badge/Series_Goal-30_Projects-7C3AED?style=for-the-badge)](#project-roadmap)
 [![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
 
-[![Explore Source](https://img.shields.io/badge/Explore_Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krushnakaale/Python-Basic-Projects)
+[![Explore Source](https://img.shields.io/badge/Explore_Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krushnakaale/Python-GUI-Projects)
 
 **Developed by [Krushna Kale](https://github.com/krushnakaale)**
 
@@ -22,7 +22,7 @@
 
 ## Overview
 
-**Python Basic Projects** is an ongoing series of small graphical applications created to practice Python fundamentals, application logic, input validation, user interfaces and local data storage.
+**Python GUI Projects** is an ongoing series of small graphical applications created to practice Python fundamentals, application logic, input validation, user interfaces and local data storage.
 
 The repository currently includes **nine source-ready projects**, each with a dedicated folder and documentation. The long-term goal is to build **30 projects**, not to claim that all 30 are complete.
 
@@ -138,8 +138,8 @@ The following source-based UI previews illustrate the current application design
 ### 1. Clone the repository
 
 ```powershell
-git clone https://github.com/krushnakaale/Python-Basic-Projects.git
-cd Python-Basic-Projects
+git clone https://github.com/krushnakaale/Python-GUI-Projects.git
+cd Python-GUI-Projects
 ```
 
 ### 2. Open a project
@@ -186,7 +186,7 @@ For Android builds, use a Linux filesystem and a compatible Buildozer/Android SD
 ## Repository Structure
 
 ```text
-Python-Basic-Projects/
+Python-GUI-Projects/
 ├── 01-Calculator/
 ├── 02-Number-Guessing-Game/
 ├── 03-Rock-Paper-Scissors/
@@ -230,15 +230,17 @@ This repository contains a root [MIT License](LICENSE). See individual projects 
 
 ## About the Developer
 
-**Krushna Kale — Software Developer & Technology Enthusiast**
+<div align="center">
+
+**Krushna Kale**
+
+**Aspiring Developer | AI & Technology Enthusiast**
 
 I build practical applications to improve my programming, problem-solving and software design skills. Through this project series, I am exploring Python, graphical interfaces, reusable logic, automated testing and cross-platform application packaging.
 
 My goal is to create straightforward, useful projects while improving code quality and learning through hands-on development.
 
 **Focus areas:** Python · GUI Applications · Automation · Software Development · Testing
-
-<div align="center">
 
 ### Connect With Me
 
