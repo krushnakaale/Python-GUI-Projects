@@ -2,11 +2,11 @@
 
 # To Do List
 
-### Python Basic Projects · Project 05
+### Python GUI Projects · Project 05
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
-[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/05-To-Do-List)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-GUI-Projects/tree/main/05-To-Do-List)
 
 **Developed by Krushna Kale**
 
@@ -23,7 +23,7 @@
 *Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate.*
 
 
-Project 05 of Python Basic Projects. A local-first Kivy task manager with priorities, due dates, search, filters and completion statistics. Tasks are stored in JSON in the application's user data directory.
+Project 05 of Python GUI Projects. A local-first Kivy task manager with priorities, due dates, search, filters and completion statistics. Tasks are stored in JSON in the application's user data directory.
 
 ## Windows (Python 3.11 or 3.12 recommended)
 
@@ -53,7 +53,7 @@ APK output: `builds/android/`. Copy back to Windows if building in WSL. Debug AP
 
 ## About the Developer
 
-**Krushna Kale — Software Developer & Technology Enthusiast**
+**Krushna Kale — Aspiring Developer | AI & Technology Enthusiast**
 
 I developed this to do list application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 
