@@ -1,8 +1,22 @@
-# Project 04 — Password Generator
+<div align="center">
+
+# Password Generator
+
+### Python Basic Projects · Project 04
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/04-Password-Generator)
+
+**Developed by Krushna Kale**
+
+</div>
+
+---
 
 A clean cross-platform password generator built with Python and Kivy. Uses the standard-library `secrets` module, configurable character groups, length, ambiguous-character filtering, and clipboard copying. The strength label is a simple heuristic, not a security guarantee. No passwords are written to disk by the app; OS clipboard history may retain copied values.
 
-## Screenshots
+## Actual Output — GUI Screenshots
 
 The screenshots were captured from the running Kivy interface on Windows.
 
@@ -46,17 +60,17 @@ See https://buildozer.readthedocs.io/en/latest/installation.html for prerequisit
 
 ## About the Developer
 
-### Krushna Kale
-**Python Developer | Software Development Enthusiast | Tech Explorer**
+**Krushna Kale — Software Developer & Technology Enthusiast**
 
-I'm **Krushna Kale**, an aspiring software developer focused on practical, reliable and user-focused applications. My interests include Python, software engineering, automation, artificial intelligence and cybersecurity. I aim to write clean, maintainable code and improve through hands-on development.
+I developed this password generator application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 
-**My Approach:** Learn continuously. Build purposefully. Improve consistently.
+<div align="center">
 
-| Platform | Profile |
-|---|---|
-| GitHub | [krushnakaale](https://github.com/krushnakaale) |
-| LinkedIn | [krushnakaale](https://www.linkedin.com/in/krushnakaale/) |
-| Instagram | [krushnakaale](https://www.instagram.com/krushnakaale/) |
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krushnakaale)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krushnakaale/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/krushnakaale/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white)](https://krushnakaale.vercel.app/)
 
-Developed by **Krushna Kale**.
+**Learn · Build · Improve**
+
+</div>
