@@ -58,55 +58,73 @@ The following source-based UI previews illustrate the current application design
 
 [Documentation](01-Calculator/README.md) · [Source code](01-Calculator/main.py)
 
-<img src="01-Calculator/source-preview.svg" alt="Calculator source-based UI preview" width="340">
+| Default screen | Action screen |
+| --- | --- |
+| <img src="01-Calculator/source-preview.svg" alt="Default UI preview" width="340"> | <img src="01-Calculator/action-preview.svg" alt="Action UI preview" width="340"> |
 
 ### 02 — Number Guessing Game
 
 [Documentation](02-Number-Guessing-Game/README.md) · [Source code](02-Number-Guessing-Game/main.py)
 
-<img src="02-Number-Guessing-Game/source-preview.svg" alt="Number Guessing Game source-based UI preview" width="340">
+| Default screen | Action screen |
+| --- | --- |
+| <img src="02-Number-Guessing-Game/source-preview.svg" alt="Default UI preview" width="340"> | <img src="02-Number-Guessing-Game/action-preview.svg" alt="Action UI preview" width="340"> |
 
 ### 03 — Rock Paper Scissors
 
 [Documentation](03-Rock-Paper-Scissors/README.md) · [Source code](03-Rock-Paper-Scissors/main.py)
 
-<img src="03-Rock-Paper-Scissors/source-preview.svg" alt="Rock Paper Scissors source-based UI preview" width="340">
+| Default screen | Action screen |
+| --- | --- |
+| <img src="03-Rock-Paper-Scissors/source-preview.svg" alt="Default UI preview" width="340"> | <img src="03-Rock-Paper-Scissors/action-preview.svg" alt="Action UI preview" width="340"> |
 
 ### 04 — Password Generator
 
 [Documentation](04-Password-Generator/README.md) · [Source code](04-Password-Generator/main.py)
 
-<img src="04-Password-Generator/source-preview.svg" alt="Password Generator source-based UI preview" width="340">
+| Default screen | Action screen |
+| --- | --- |
+| <img src="04-Password-Generator/source-preview.svg" alt="Default UI preview" width="340"> | <img src="04-Password-Generator/action-preview.svg" alt="Action UI preview" width="340"> |
 
 ### 05 — To Do List
 
 [Documentation](05-To-Do-List/README.md) · [Source code](05-To-Do-List/main.py)
 
-<img src="05-To-Do-List/source-preview.svg" alt="To Do List source-based UI preview" width="340">
+| Default screen | Action screen |
+| --- | --- |
+| <img src="05-To-Do-List/source-preview.svg" alt="Default UI preview" width="340"> | <img src="05-To-Do-List/action-preview.svg" alt="Action UI preview" width="340"> |
 
 ### 06 — Smart Quiz App
 
 [Documentation](06-Smart-Quiz-App/README.md) · [Source code](06-Smart-Quiz-App/main.py)
 
-<img src="06-Smart-Quiz-App/source-preview.svg" alt="Smart Quiz App source-based UI preview" width="340">
+| Default screen | Action screen |
+| --- | --- |
+| <img src="06-Smart-Quiz-App/source-preview.svg" alt="Default UI preview" width="340"> | <img src="06-Smart-Quiz-App/action-preview.svg" alt="Action UI preview" width="340"> |
 
 ### 07 — Smart Digital Clock
 
 [Documentation](07-Smart-Digital-Clock/README.md) · [Source code](07-Smart-Digital-Clock/main.py)
 
-<img src="07-Smart-Digital-Clock/source-preview.svg" alt="Smart Digital Clock source-based UI preview" width="340">
+| Default screen | Action screen |
+| --- | --- |
+| <img src="07-Smart-Digital-Clock/source-preview.svg" alt="Default UI preview" width="340"> | <img src="07-Smart-Digital-Clock/action-preview.svg" alt="Action UI preview" width="340"> |
 
 ### 08 — Smart QR Generator
 
 [Documentation](08-Smart-QR-Generator/README.md) · [Source code](08-Smart-QR-Generator/main.py)
 
-<img src="08-Smart-QR-Generator/source-preview.svg" alt="Smart QR Generator source-based UI preview" width="340">
+| Default screen | Action screen |
+| --- | --- |
+| <img src="08-Smart-QR-Generator/source-preview.svg" alt="Default UI preview" width="340"> | <img src="08-Smart-QR-Generator/action-preview.svg" alt="Action UI preview" width="340"> |
 
 ### 09 — Smart Unit Converter
 
 [Documentation](09-Smart-Unit-Converter/README.md) · [Source code](09-Smart-Unit-Converter/main.py)
 
-<img src="09-Smart-Unit-Converter/source-preview.svg" alt="Smart Unit Converter source-based UI preview" width="340">
+| Default screen | Action screen |
+| --- | --- |
+| <img src="09-Smart-Unit-Converter/source-preview.svg" alt="Default UI preview" width="340"> | <img src="09-Smart-Unit-Converter/action-preview.svg" alt="Action UI preview" width="340"> |
 
 ## Quick Start
 
