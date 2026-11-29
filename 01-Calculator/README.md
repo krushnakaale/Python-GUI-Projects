@@ -2,11 +2,11 @@
 
 # Calculator
 
-### Python Basic Projects · Project 01
+### Python GUI Projects · Project 01
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
-[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/01-Calculator)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-GUI-Projects/tree/main/01-Calculator)
 
 **Developed by Krushna Kale**
 
@@ -23,7 +23,7 @@
 *Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate.*
 
 
-A graphical calculator built with **Python and Kivy**. It evaluates arithmetic expressions, supports mouse, touch, and desktop keyboard input, and keeps a scrollable history for the current session. This is the first project in the [Python Basic Projects collection](../README.md).
+A graphical calculator built with **Python and Kivy**. It evaluates arithmetic expressions, supports mouse, touch, and desktop keyboard input, and keeps a scrollable history for the current session. This is the first project in the [Python GUI Projects collection](../README.md).
 
 ## Features
 
@@ -109,7 +109,7 @@ The unit tests exercise arithmetic and error handling without launching Kivy. Ru
 
 ## About the Developer
 
-**Krushna Kale — Software Developer & Technology Enthusiast**
+**Krushna Kale — Aspiring Developer | AI & Technology Enthusiast**
 
 I developed this calculator application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 
