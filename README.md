@@ -52,103 +52,61 @@ The projects primarily use **Kivy** for their GUI. Where provided, application l
 
 ## Project Showcase
 
-The following images are included in the respective project folders. See each project's README for detailed features, configuration and screenshots.
+The following source-based UI previews illustrate the current application designs. They are reconstructed from Python source, not verified runtime screenshots.
 
 ### 01 — Calculator
 
-A dark-themed calculator featuring basic arithmetic, parentheses, square roots, square operations, keyboard support and a scrollable session history.
-
 [Documentation](01-Calculator/README.md) · [Source code](01-Calculator/main.py)
 
-| Calculator | Calculation history |
-| --- | --- |
-| ![Calculator running with a dark keypad and calculated result](01-Calculator/screenshots/calculator.png) | ![Calculator history view](01-Calculator/screenshots/history.png) |
+<img src="01-Calculator/source-preview.svg" alt="Calculator source-based UI preview" width="340">
 
 ### 02 — Number Guessing Game
 
-Choose Easy, Medium or Hard difficulty, receive higher/lower hints, review round history and track game statistics.
-
 [Documentation](02-Number-Guessing-Game/README.md) · [Source code](02-Number-Guessing-Game/main.py)
 
-| Higher hint | Winning round |
-| --- | --- |
-| ![Number guessing game showing higher hint](02-Number-Guessing-Game/docs/screenshots/higher-hint.png) | ![Number guessing game showing a winning result](02-Number-Guessing-Game/docs/screenshots/round-won.png) |
+<img src="02-Number-Guessing-Game/source-preview.svg" alt="Number Guessing Game source-based UI preview" width="340">
 
 ### 03 — Rock Paper Scissors
 
-Play against a randomized computer opponent in best-of-three, best-of-five or best-of-seven matches, with round feedback and local match statistics.
-
 [Documentation](03-Rock-Paper-Scissors/README.md) · [Source code](03-Rock-Paper-Scissors/main.py)
 
-> No screenshot asset is currently tracked for this project. Its README provides the implemented feature details and build instructions.
+<img src="03-Rock-Paper-Scissors/source-preview.svg" alt="Rock Paper Scissors source-based UI preview" width="340">
 
 ### 04 — Password Generator
 
-Create passwords with configurable length, character groups and exclusion options. Uses Python's `secrets` module for password generation.
-
 [Documentation](04-Password-Generator/README.md) · [Source code](04-Password-Generator/main.py)
 
-| Generator | Custom settings |
-| --- | --- |
-| ![Password generator default interface](04-Password-Generator/screenshots/generator-home.png) | ![Password generator custom options](04-Password-Generator/screenshots/generator-custom.png) |
+<img src="04-Password-Generator/source-preview.svg" alt="Password Generator source-based UI preview" width="340">
 
-> A password-strength label is only a heuristic. Copied passwords may remain in operating-system clipboard history.
-
-### 05 — Smart To-Do List
-
-Organize personal tasks with priorities, due dates, completion statistics, searching and filters. Data is stored locally as JSON.
+### 05 — To Do List
 
 [Documentation](05-To-Do-List/README.md) · [Source code](05-To-Do-List/main.py)
 
-| Task overview | Task editor |
-| --- | --- |
-| ![Smart To-Do List main view](05-To-Do-List/screenshots/todo-home.png) | ![Smart To-Do List task editor](05-To-Do-List/screenshots/todo-editor.png) |
+<img src="05-To-Do-List/source-preview.svg" alt="To Do List source-based UI preview" width="340">
 
 ### 06 — Smart Quiz App
 
-Practice quiz questions from three categories with randomized order, a per-question countdown, feedback and saved best scores.
-
 [Documentation](06-Smart-Quiz-App/README.md) · [Source code](06-Smart-Quiz-App/main.py)
 
-| Categories | Questions | Results |
-| --- | --- | --- |
-| ![Quiz category selection](06-Smart-Quiz-App/screenshots/categories.png) | ![Quiz question view](06-Smart-Quiz-App/screenshots/question.png) | ![Quiz results](06-Smart-Quiz-App/screenshots/results.png) |
+<img src="06-Smart-Quiz-App/source-preview.svg" alt="Smart Quiz App source-based UI preview" width="340">
 
 ### 07 — Smart Digital Clock
 
-A multi-tool clock featuring local time, world time, a stopwatch with laps and a countdown timer. Theme settings are saved locally.
-
 [Documentation](07-Smart-Digital-Clock/README.md) · [Source code](07-Smart-Digital-Clock/main.py)
 
-| Digital clock | World clock |
-| --- | --- |
-| ![Smart Digital Clock local time](07-Smart-Digital-Clock/screenshots/clock.png) | ![Smart Digital Clock world times](07-Smart-Digital-Clock/screenshots/world-clock.png) |
-| Stopwatch | Countdown timer |
-| ![Stopwatch with lap time](07-Smart-Digital-Clock/screenshots/stopwatch.png) | ![Countdown timer running](07-Smart-Digital-Clock/screenshots/timer.png) |
-
-> Countdown feedback is visual; background alarm support is not implemented.
+<img src="07-Smart-Digital-Clock/source-preview.svg" alt="Smart Digital Clock source-based UI preview" width="340">
 
 ### 08 — Smart QR Generator
 
-Generate QR codes offline for text, websites, email, phone and Wi-Fi information, then preview and export PNG images.
-
 [Documentation](08-Smart-QR-Generator/README.md) · [Source code](08-Smart-QR-Generator/main.py)
 
-| Text QR | Website QR | Email QR |
-| --- | --- | --- |
-| ![Example text QR code](08-Smart-QR-Generator/examples/text.png) | ![Example website QR code](08-Smart-QR-Generator/examples/website.png) | ![Example email QR code](08-Smart-QR-Generator/examples/email.png) |
-
-> Wi-Fi QR codes can contain credentials. Share generated images only with intended recipients.
+<img src="08-Smart-QR-Generator/source-preview.svg" alt="Smart QR Generator source-based UI preview" width="340">
 
 ### 09 — Smart Unit Converter
 
-An offline conversion tool covering length, weight, temperature, area, volume, speed, time and digital storage, with live results and a saved history.
-
 [Documentation](09-Smart-Unit-Converter/README.md) · [Source code](09-Smart-Unit-Converter/main.py)
 
-![Actual Python conversion demo and test output](09-Smart-Unit-Converter/screenshots/actual-output.png)
-
-> The tracked image shows real **terminal conversion and test output**, not the Kivy GUI. The project documentation notes that GUI execution was not verified in its authoring environment.
+<img src="09-Smart-Unit-Converter/source-preview.svg" alt="Smart Unit Converter source-based UI preview" width="340">
 
 ## Quick Start
 
@@ -232,7 +190,8 @@ Project-Name/
 ├── *_logic.py              # Pure-Python logic, where included
 ├── requirements.txt
 ├── tests/
-├── screenshots/            # Where available
+├── source-preview.svg      # Reconstructed UI preview
+├── screenshots/            # Archived captures, where available
 ├── scripts/                # Packaging scripts, where included
 ├── buildozer.spec
 ├── builds/
