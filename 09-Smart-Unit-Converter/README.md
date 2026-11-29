@@ -1,4 +1,17 @@
+<div align="center">
+
 # Smart Unit Converter
+
+### Python Basic Projects · Project 09
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)](https://python.org/)
+[![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
+
+**Developed by Krushna Kale**
+
+</div>
+
+---
 
 Project 09 | Python Basic Projects
 
@@ -55,8 +68,17 @@ Output: `builds/android/`. Copy APK back to Windows if needed. Build configurati
 
 ## About the Developer
 
-**Krushna Kale | Aspiring Software Developer**
+**Krushna Kale — Software Developer & Technology Enthusiast**
 
-I build practical Python projects to strengthen my programming skills, explore software engineering practices, and turn ideas into functional applications. My focus is clean, maintainable code and continuous learning.
+I developed this application to explore Python, graphical interfaces, reusable logic and automated testing.
 
-[GitHub](https://github.com/krushnakaale) · [LinkedIn](https://www.linkedin.com/in/krushnakaale/) · [Instagram](https://www.instagram.com/krushnakaale/)
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/krushnakaale)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/krushnakaale/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel)](https://krushnakaale.vercel.app/)
+
+**Learn · Build · Improve**
+
+</div>
