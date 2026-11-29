@@ -1,8 +1,22 @@
-# Project 05 — Smart To-Do List Manager
+<div align="center">
+
+# To Do List
+
+### Python Basic Projects · Project 05
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/05-To-Do-List)
+
+**Developed by Krushna Kale**
+
+</div>
+
+---
 
 Project 05 of Python Basic Projects. A local-first Kivy task manager with priorities, due dates, search, filters and completion statistics. Tasks are stored in JSON in the application's user data directory.
 
-## Screenshots
+## Actual Output — GUI Screenshots
 
 The screenshots were captured from the running Kivy interface on Windows.
 
@@ -38,10 +52,17 @@ APK output: `builds/android/`. Copy back to Windows if building in WSL. Debug AP
 
 ## About the Developer
 
-**Krushna Kale | Aspiring Software Developer**
+**Krushna Kale — Software Developer & Technology Enthusiast**
 
-The Python Basic Projects collection reflects my commitment to clean, maintainable code, hands-on learning and practical software development.
+I developed this to do list application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 
-*Learn continuously. Build purposefully. Improve consistently.*
+<div align="center">
 
-[GitHub](https://github.com/krushnakaale) | [LinkedIn](https://www.linkedin.com/in/krushnakaale/) | [Instagram](https://www.instagram.com/krushnakaale/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krushnakaale)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krushnakaale/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/krushnakaale/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white)](https://krushnakaale.vercel.app/)
+
+**Learn · Build · Improve**
+
+</div>
