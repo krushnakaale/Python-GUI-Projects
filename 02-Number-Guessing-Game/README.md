@@ -16,20 +16,12 @@
 
 ## Source-Based UI Preview
 
-![Reconstructed application interface](source-preview.svg)
+<img src="source-preview.svg" alt="Reconstructed application interface" width="340">
 
-*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate.*
 
 
 Project 02 in **Python Basic Projects**, built by **Krushna Kale**. Guess the secret number before you run out of attempts. The Kivy desktop app gives you a higher or lower hint after each incorrect guess.
-
-## Actual Output — GUI Screenshots
-
-| Higher hint | Winning round |
-| --- | --- |
-| ![Medium round showing Try Higher clue with modern dark card UI and 7 attempts remaining](docs/screenshots/higher-hint.png) | ![Medium round won in two guesses with score of 80, career stats, and round guess history](docs/screenshots/round-won.png) |
-
-Both images were captured from the running professional Kivy interface on Windows.
 
 ## Key Features
 
