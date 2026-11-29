@@ -2,11 +2,11 @@
 
 # Smart Quiz App
 
-### Python Basic Projects · Project 06
+### Python GUI Projects · Project 06
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
-[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/06-Smart-Quiz-App)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-GUI-Projects/tree/main/06-Smart-Quiz-App)
 
 **Developed by Krushna Kale**
 
@@ -46,7 +46,7 @@ Copy the source into your Linux home directory, excluding Windows virtual enviro
 
 ## About the Developer
 
-**Krushna Kale — Software Developer & Technology Enthusiast**
+**Krushna Kale — Aspiring Developer | AI & Technology Enthusiast**
 
 I developed this smart quiz app application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 
