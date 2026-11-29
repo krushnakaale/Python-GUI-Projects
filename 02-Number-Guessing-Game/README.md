@@ -1,8 +1,22 @@
+<div align="center">
+
 # Number Guessing Game
+
+### Python Basic Projects · Project 02
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/02-Number-Guessing-Game)
+
+**Developed by Krushna Kale**
+
+</div>
+
+---
 
 Project 02 in **Python Basic Projects**, built by **Krushna Kale**. Guess the secret number before you run out of attempts. The Kivy desktop app gives you a higher or lower hint after each incorrect guess.
 
-## Screenshots
+## Actual Output — GUI Screenshots
 
 | Higher hint | Winning round |
 | --- | --- |
@@ -100,3 +114,20 @@ On Linux or WSL2, copy the project into your Linux home directory. Set up a Linu
 ```
 
 The `.gitkeep` files keep the output folders in the project before anyone builds it.
+
+## About the Developer
+
+**Krushna Kale — Software Developer & Technology Enthusiast**
+
+I developed this number guessing game application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krushnakaale)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krushnakaale/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/krushnakaale/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white)](https://krushnakaale.vercel.app/)
+
+**Learn · Build · Improve**
+
+</div>
