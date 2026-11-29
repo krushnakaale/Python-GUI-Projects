@@ -1,6 +1,6 @@
 # Python Basic Projects — Beginner Programming Exercises
 
-Practice Python programming with small games, calculators and utility applications. This growing collection includes seven source-ready projects toward a planned thirty.
+Practice Python programming with small games, calculators and utility applications. This growing collection includes nine source-ready projects toward a planned thirty.
 
 A growing collection of 30 beginner-friendly Python projects.
 
@@ -14,8 +14,11 @@ A growing collection of 30 beginner-friendly Python projects.
 | 06  | [Smart Quiz App](06-Smart-Quiz-App/)             | Source ready |
 | 07  | [Smart Digital Clock](07-Smart-Digital-Clock/) | Source ready |
 | 08  | [Smart QR Generator](08-Smart-QR-Generator/) | Source ready |
+| 09  | [Smart Unit Converter](09-Smart-Unit-Converter/) | Source ready |
 
 Project 08 generates QR codes offline and exports them as PNG. [View sample outputs](08-Smart-QR-Generator/#sample-outputs).
+
+Project 09 is an offline Kivy unit converter across eight categories with automated tests. [View actual output](09-Smart-Unit-Converter/#actual-output).
 
 More projects will be added over time.
 
