@@ -15,9 +15,9 @@
 
 ## Source-Based UI Preview
 
-![Reconstructed application interface](source-preview.svg)
+<img src="source-preview.svg" alt="Reconstructed application interface" width="340">
 
-*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate.*
 
 
 Project 09 | Python Basic Projects
@@ -30,14 +30,6 @@ A clean, offline Kivy application for converting units across eight categories. 
 - Live results, swap units, copy, reset and locally saved conversion history (latest 20, with five displayed).
 - Input validation and absolute-zero checks. KB uses decimal units; KiB uses binary units.
 
-## Actual output
-
-The screenshot below captures the real Python conversion demo and automated tests running in a terminal. It is **not** a GUI screenshot: Kivy could not be installed in the offline authoring environment.
-
-![Actual conversion and test output](screenshots/actual-output.png)
-
-Run the same demo with `python -m scripts.demo`.
-
 ## Windows setup
 
 Python 3.11 or 3.12 recommended. From this project folder in PowerShell:
@@ -48,7 +40,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe main.py
 ```
 
-To add a real GUI screenshot, run the app, use Win+Shift+S, and save the capture as `screenshots/gui.png`. Then add `![Application screenshot](screenshots/gui.png)` to this README.
+
 
 ## Tests
 
