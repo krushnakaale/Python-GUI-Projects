@@ -14,6 +14,13 @@
 
 ---
 
+## Source-Based UI Preview
+
+![Reconstructed application interface](source-preview.svg)
+
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+
+
 A minimal cross-platform clock with world time, stopwatch, laps, countdown and persistent theme settings. Timer feedback is visual; background alarms are not supported.
 
 ## Actual Output — GUI Screenshots
