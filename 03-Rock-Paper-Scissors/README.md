@@ -1,6 +1,24 @@
-# Rock Paper Scissors — Python Basic Project 03
+<div align="center">
+
+# Rock Paper Scissors
+
+### Python Basic Projects · Project 03
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/03-Rock-Paper-Scissors)
+
+**Developed by Krushna Kale**
+
+</div>
+
+---
 
 A clean, cross-platform Rock Paper Scissors game built with **Python and Kivy**.
+
+## Actual Output
+
+No runtime screenshot is currently tracked for this project. Run the Kivy application using the Windows setup below to view the actual interface. A screenshot must be captured from a real run before adding it here.
 
 ## Features
 
@@ -90,14 +108,17 @@ cp builds/android/*.apk /mnt/e/Python-Basic-Projects/Python-Basic-Projects/03-Ro
 
 ## About the Developer
 
-**Krushna Kale** — Python Developer | Software Development Enthusiast | Tech Explorer
+**Krushna Kale — Software Developer & Technology Enthusiast**
 
-I build practical, user-focused software while strengthening my skills in Python, software engineering, automation, AI and cybersecurity. I value clear code, continuous learning and thoughtful problem-solving.
+I developed this rock paper scissors application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 
-- [GitHub](https://github.com/krushnakaale)
-- [LinkedIn](https://www.linkedin.com/in/krushnakaale/)
-- [Instagram](https://www.instagram.com/krushna_kaale/)
+<div align="center">
 
-_LinkedIn and Instagram links are based on the supplied username and have not been independently verified._
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krushnakaale)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krushnakaale/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/krushnakaale/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white)](https://krushnakaale.vercel.app/)
 
-© 2026 Krushna Kale. See the parent repository for licensing details.
+**Learn · Build · Improve**
+
+</div>
