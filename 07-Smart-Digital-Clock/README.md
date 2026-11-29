@@ -1,8 +1,22 @@
-# Project 07 — Smart Digital Clock
+<div align="center">
+
+# Smart Digital Clock
+
+### Python Basic Projects · Project 07
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/07-Smart-Digital-Clock)
+
+**Developed by Krushna Kale**
+
+</div>
+
+---
 
 A minimal cross-platform clock with world time, stopwatch, laps, countdown and persistent theme settings. Timer feedback is visual; background alarms are not supported.
 
-## Screenshots
+## Actual Output — GUI Screenshots
 
 ### Clock
 
@@ -53,8 +67,17 @@ APK output: `builds/android/`. Android toolchain compatibility depends on the in
 
 ## About the Developer
 
-**Krushna Kale | Python Developer & Technology Enthusiast**
+**Krushna Kale — Software Developer & Technology Enthusiast**
 
-The Python Basic Projects collection reflects my commitment to clean, maintainable code, continuous learning and practical software development.
+I developed this smart digital clock application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 
-[GitHub](https://github.com/krushnakaale) | [LinkedIn](https://www.linkedin.com/in/krushnakaale/) | [Instagram](https://www.instagram.com/krushna_kaale/)
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krushnakaale)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krushnakaale/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/krushnakaale/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white)](https://krushnakaale.vercel.app/)
+
+**Learn · Build · Improve**
+
+</div>
