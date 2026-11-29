@@ -1,8 +1,22 @@
-# Smart Quiz App | Project 06
+<div align="center">
+
+# Smart Quiz App
+
+### Python Basic Projects · Project 06
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/06-Smart-Quiz-App)
+
+**Developed by Krushna Kale**
+
+</div>
+
+---
 
 A cross-platform Python/Kivy quiz with 15 questions across three categories, randomized question order, 20-second timer, feedback, accuracy and local best scores.
 
-## Screenshots
+## Actual Output — GUI Screenshots
 
 ### Category selection
 
@@ -37,12 +51,17 @@ Copy the source into your Linux home directory, excluding Windows virtual enviro
 
 ## About the Developer
 
-### Krushna Kale
+**Krushna Kale — Software Developer & Technology Enthusiast**
 
-**Python Developer | Software Development Enthusiast | Tech Explorer**
+I developed this smart quiz app application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 
-I'm Krushna Kale, an aspiring software developer focused on practical, reliable applications. The Python Basic Projects collection reflects my commitment to clean, maintainable code, continuous learning and hands-on problem-solving.
+<div align="center">
 
-**My Approach:** Learn continuously. Build purposefully. Improve consistently.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krushnakaale)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krushnakaale/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/krushnakaale/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white)](https://krushnakaale.vercel.app/)
 
-[GitHub](https://github.com/krushnakaale) | [LinkedIn](https://www.linkedin.com/in/krushnakaale/) | [Instagram](https://www.instagram.com/krushnakaale/)
+**Learn · Build · Improve**
+
+</div>
