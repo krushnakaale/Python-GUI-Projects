@@ -16,20 +16,12 @@
 
 ## Source-Based UI Preview
 
-![Reconstructed application interface](source-preview.svg)
+<img src="source-preview.svg" alt="Reconstructed application interface" width="340">
 
-*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate.*
 
 
 A clean cross-platform password generator built with Python and Kivy. Uses the standard-library `secrets` module, configurable character groups, length, ambiguous-character filtering, and clipboard copying. The strength label is a simple heuristic, not a security guarantee. No passwords are written to disk by the app; OS clipboard history may retain copied values.
-
-## Actual Output — GUI Screenshots
-
-The screenshots were captured from the running Kivy interface on Windows.
-
-| Default Generator View | Custom Settings & Exclusions |
-| ---------------------- | ---------------------------- |
-| ![Default view with 16 character strong password and options](screenshots/generator-home.png) | ![Custom 24 character password with similar characters excluded](screenshots/generator-custom.png) |
 
 ## Windows setup
 Use Python 3.11 or 3.12 with Kivy wheels available.
