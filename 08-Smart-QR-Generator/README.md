@@ -2,7 +2,7 @@
 
 # Smart QR Generator
 
-### Python Basic Projects · Project 08
+### Python GUI Projects · Project 08
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)](https://python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
@@ -39,7 +39,7 @@ Copy the source into Linux home, excluding Windows virtual environments and buil
 
 ## About the Developer
 
-**Krushna Kale — Software Developer & Technology Enthusiast**
+**Krushna Kale — Aspiring Developer | AI & Technology Enthusiast**
 
 I developed this application to explore Python, graphical interfaces, reusable logic and automated testing.
 
