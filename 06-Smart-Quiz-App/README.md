@@ -16,26 +16,12 @@
 
 ## Source-Based UI Preview
 
-![Reconstructed application interface](source-preview.svg)
+<img src="source-preview.svg" alt="Reconstructed application interface" width="340">
 
-*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate.*
 
 
 A cross-platform Python/Kivy quiz with 15 questions across three categories, randomized question order, 20-second timer, feedback, accuracy and local best scores.
-
-## Actual Output — GUI Screenshots
-
-### Category selection
-
-![Smart Quiz home screen with three categories and their best scores](screenshots/categories.png)
-
-### Quiz question
-
-![Python quiz question with a progress bar, timer, score, and four answer choices](screenshots/question.png)
-
-### Results
-
-![Quiz results showing a score of 5 out of 5 and 100 percent accuracy](screenshots/results.png)
 
 ## Windows (Python 3.11 or 3.12)
 
