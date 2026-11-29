@@ -2,11 +2,11 @@
 
 # Password Generator
 
-### Python Basic Projects · Project 04
+### Python GUI Projects · Project 04
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
-[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/04-Password-Generator)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-GUI-Projects/tree/main/04-Password-Generator)
 
 **Developed by Krushna Kale**
 
@@ -47,21 +47,21 @@ With the environment activated, run `.\scripts\build_windows.bat`. Output: `buil
 Install compatible Java (JDK 17 recommended), Python, compiler, zip/unzip, autoconf, automake, libtool, pkg-config, libffi-dev, libssl-dev, zlib development headers and other Buildozer prerequisites. Use a Linux filesystem, not /mnt/e, for builds. A supported Python version and compatible python-for-android toolchain are required; Kali rolling may need additional adjustments.
 
 ```bash
-mkdir -p ~/Python-Basic-Projects
-cp -r /mnt/e/Python-Basic-Projects/Python-Basic-Projects/04-Password-Generator ~/Python-Basic-Projects/
-cd ~/Python-Basic-Projects/04-Password-Generator
+mkdir -p ~/Python-GUI-Projects
+cp -r /mnt/e/Python-GUI-Projects/Python-GUI-Projects/04-Password-Generator ~/Python-GUI-Projects/
+cd ~/Python-GUI-Projects/04-Password-Generator
 python3 -m venv .venv-linux
 source .venv-linux/bin/activate
 pip install buildozer setuptools 'cython<3'
 bash scripts/build_android.sh
-cp builds/android/*.apk /mnt/e/Python-Basic-Projects/Python-Basic-Projects/04-Password-Generator/builds/android/
+cp builds/android/*.apk /mnt/e/Python-GUI-Projects/Python-GUI-Projects/04-Password-Generator/builds/android/
 ```
 
 See https://buildozer.readthedocs.io/en/latest/installation.html for prerequisites. APK is a debug build for testing. Compiled binaries are not included; use GitHub Releases for distribution.
 
 ## About the Developer
 
-**Krushna Kale — Software Developer & Technology Enthusiast**
+**Krushna Kale — Aspiring Developer | AI & Technology Enthusiast**
 
 I developed this password generator application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 
