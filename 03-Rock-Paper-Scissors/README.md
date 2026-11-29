@@ -14,6 +14,13 @@
 
 ---
 
+## Source-Based UI Preview
+
+![Reconstructed application interface](source-preview.svg)
+
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+
+
 A clean, cross-platform Rock Paper Scissors game built with **Python and Kivy**.
 
 ## Actual Output
