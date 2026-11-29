@@ -2,11 +2,11 @@
 
 # Number Guessing Game
 
-### Python Basic Projects · Project 02
+### Python GUI Projects · Project 02
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
-[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/02-Number-Guessing-Game)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-GUI-Projects/tree/main/02-Number-Guessing-Game)
 
 **Developed by Krushna Kale**
 
@@ -23,7 +23,7 @@
 *Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate.*
 
 
-Project 02 in **Python Basic Projects**, built by **Krushna Kale**. Guess the secret number before you run out of attempts. The Kivy desktop app gives you a higher or lower hint after each incorrect guess.
+Project 02 in **Python GUI Projects**, built by **Krushna Kale**. Guess the secret number before you run out of attempts. The Kivy desktop app gives you a higher or lower hint after each incorrect guess.
 
 ## Key Features
 
@@ -118,7 +118,7 @@ The `.gitkeep` files keep the output folders in the project before anyone builds
 
 ## About the Developer
 
-**Krushna Kale — Software Developer & Technology Enthusiast**
+**Krushna Kale — Aspiring Developer | AI & Technology Enthusiast**
 
 I developed this number guessing game application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 
