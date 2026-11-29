@@ -16,20 +16,12 @@
 
 ## Source-Based UI Preview
 
-![Reconstructed application interface](source-preview.svg)
+<img src="source-preview.svg" alt="Reconstructed application interface" width="340">
 
-*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate. Existing captured outputs below are retained where available.*
+*Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate.*
 
 
 Project 05 of Python Basic Projects. A local-first Kivy task manager with priorities, due dates, search, filters and completion statistics. Tasks are stored in JSON in the application's user data directory.
-
-## Actual Output — GUI Screenshots
-
-The screenshots were captured from the running Kivy interface on Windows.
-
-| Tasks Overview & Progress | New Task Editor |
-| ------------------------- | --------------- |
-| ![Tasks list with priorities and progress](screenshots/todo-home.png) | ![New task editor modal dialog](screenshots/todo-editor.png) |
 
 ## Windows (Python 3.11 or 3.12 recommended)
 
