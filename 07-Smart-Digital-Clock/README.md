@@ -16,7 +16,9 @@
 
 ## Source-Based UI Preview
 
-<img src="source-preview.svg" alt="Reconstructed application interface" width="340">
+| Default screen | Action screen |
+| --- | --- |
+| <img src="source-preview.svg" alt="Default UI preview" width="340"> | <img src="action-preview.svg" alt="Action UI preview" width="340"> |
 
 *Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate.*
 
