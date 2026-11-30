@@ -2,7 +2,7 @@
 
 # Smart Unit Converter
 
-### Python GUI Projects · Project 09
+### Python Basic Projects · Project 09
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)](https://python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
@@ -22,7 +22,7 @@
 *Illustrative reconstruction from the Python UI source, not a runtime screenshot. Sample values and layout are approximate.*
 
 
-Project 09 | Python GUI Projects
+Project 09 | Python Basic Projects
 
 A clean, offline Kivy application for converting units across eight categories. Conversion logic is independent of the interface and covered by automated tests.
 
@@ -69,7 +69,7 @@ Output: `builds/android/`. Copy APK back to Windows if needed. Build configurati
 
 ## About the Developer
 
-**Krushna Kale — Aspiring Developer | AI & Technology Enthusiast**
+**Krushna Kale — Software Developer & Technology Enthusiast**
 
 I developed this application to explore Python, graphical interfaces, reusable logic and automated testing.
 

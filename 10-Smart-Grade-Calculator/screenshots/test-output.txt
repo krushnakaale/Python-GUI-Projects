@@ -1,0 +1,12 @@
+test_average (test_grade.GradeTests.test_average) ... ok
+test_boundary (test_grade.GradeTests.test_boundary) ... ok
+test_empty (test_grade.GradeTests.test_empty) ... ok
+test_fail (test_grade.GradeTests.test_fail) ... ok
+test_grade (test_grade.GradeTests.test_grade) ... ok
+test_invalid (test_grade.GradeTests.test_invalid) ... ok
+test_name (test_grade.GradeTests.test_name) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

@@ -2,11 +2,11 @@
 
 # Smart Digital Clock
 
-### Python GUI Projects · Project 07
+### Python Basic Projects · Project 07
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
-[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-GUI-Projects/tree/main/07-Smart-Digital-Clock)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/07-Smart-Digital-Clock)
 
 **Developed by Krushna Kale**
 
@@ -58,7 +58,7 @@ APK output: `builds/android/`. Android toolchain compatibility depends on the in
 
 ## About the Developer
 
-**Krushna Kale — Aspiring Developer | AI & Technology Enthusiast**
+**Krushna Kale — Software Developer & Technology Enthusiast**
 
 I developed this smart digital clock application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 

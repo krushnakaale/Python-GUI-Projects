@@ -1,0 +1,9 @@
+$ python grade_demo.py
+
+English             88/100   PASS
+Mathematics         94/100   PASS
+Science             82/100   PASS
+
+Total: 264/300
+Percentage: 88.00%
+Grade: A | PASS

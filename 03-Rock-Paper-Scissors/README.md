@@ -2,11 +2,11 @@
 
 # Rock Paper Scissors
 
-### Python GUI Projects · Project 03
+### Python Basic Projects · Project 03
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
-[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-GUI-Projects/tree/main/03-Rock-Paper-Scissors)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/krushnakaale/Python-Basic-Projects/tree/main/03-Rock-Paper-Scissors)
 
 **Developed by Krushna Kale**
 
@@ -43,7 +43,7 @@ A clean, cross-platform Rock Paper Scissors game built with **Python and Kivy**.
 ## Run on Windows (PowerShell)
 
 ```powershell
-cd E:\Python-GUI-Projects\Python-GUI-Projects\03-Rock-Paper-Scissors
+cd E:\Python-Basic-Projects\Python-Basic-Projects\03-Rock-Paper-Scissors
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
@@ -74,9 +74,9 @@ Android builds require a Linux environment, Java, Buildozer and Android SDK/NDK 
 ```bash
 sudo apt update
 sudo apt install -y default-jdk git zip unzip python3 python3-venv python3-pip python3-dev build-essential autoconf automake libtool pkg-config cmake libffi-dev libssl-dev zlib1g-dev
-mkdir -p ~/Python-GUI-Projects
-cp -r /mnt/e/Python-GUI-Projects/Python-GUI-Projects/03-Rock-Paper-Scissors ~/Python-GUI-Projects/
-cd ~/Python-GUI-Projects/03-Rock-Paper-Scissors
+mkdir -p ~/Python-Basic-Projects
+cp -r /mnt/e/Python-Basic-Projects/Python-Basic-Projects/03-Rock-Paper-Scissors ~/Python-Basic-Projects/
+cd ~/Python-Basic-Projects/03-Rock-Paper-Scissors
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -87,8 +87,8 @@ bash scripts/build_android.sh
 Buildozer downloads the Android toolchain on first use. Additional Kali-specific dependencies may be necessary. Output is copied to `builds/android/` after a successful build. To copy to Windows:
 
 ```bash
-mkdir -p /mnt/e/Python-GUI-Projects/Python-GUI-Projects/03-Rock-Paper-Scissors/builds/android
-cp builds/android/*.apk /mnt/e/Python-GUI-Projects/Python-GUI-Projects/03-Rock-Paper-Scissors/builds/android/
+mkdir -p /mnt/e/Python-Basic-Projects/Python-Basic-Projects/03-Rock-Paper-Scissors/builds/android
+cp builds/android/*.apk /mnt/e/Python-Basic-Projects/Python-Basic-Projects/03-Rock-Paper-Scissors/builds/android/
 ```
 
 **Note:** Source code and build scripts are included; compiled `.exe` and `.apk` are not prebuilt. Validate builds on your own devices.
@@ -113,7 +113,7 @@ cp builds/android/*.apk /mnt/e/Python-GUI-Projects/Python-GUI-Projects/03-Rock-P
 
 ## About the Developer
 
-**Krushna Kale — Aspiring Developer | AI & Technology Enthusiast**
+**Krushna Kale — Software Developer & Technology Enthusiast**
 
 I developed this rock paper scissors application to practice Python programming, graphical interface development, reusable application logic and software testing through hands-on development.
 
