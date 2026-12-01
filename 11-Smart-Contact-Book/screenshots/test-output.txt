@@ -1,0 +1,12 @@
+test_add_reload (test_contacts.Tests.test_add_reload) ... ok
+test_delete (test_contacts.Tests.test_delete) ... ok
+test_edit (test_contacts.Tests.test_edit) ... ok
+test_export (test_contacts.Tests.test_export) ... ok
+test_favorite (test_contacts.Tests.test_favorite) ... ok
+test_search (test_contacts.Tests.test_search) ... ok
+test_validation (test_contacts.Tests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.007s
+
+OK

@@ -1,0 +1,5 @@
+SMART CONTACT BOOK | Demo
+Total: 1
+Favorites: 1
+Search: sample
+Sample Contact | Work | demo@example.com
