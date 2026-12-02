@@ -1,0 +1,12 @@
+test_delete (test_notes.TestNotes.test_delete) ... ok
+test_invalid (test_notes.TestNotes.test_invalid) ... ok
+test_rename (test_notes.TestNotes.test_rename) ... ok
+test_save (test_notes.TestNotes.test_save) ... ok
+test_search (test_notes.TestNotes.test_search) ... ok
+test_stats (test_notes.TestNotes.test_stats) ... ok
+test_unicode (test_notes.TestNotes.test_unicode) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+OK
