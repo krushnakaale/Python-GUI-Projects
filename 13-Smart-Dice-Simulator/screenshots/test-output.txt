@@ -1,0 +1,11 @@
+test_bounds (test_dice.Tests.test_bounds) ... ok
+test_count (test_dice.Tests.test_count) ... ok
+test_invalid (test_dice.Tests.test_invalid) ... ok
+test_reset (test_dice.Tests.test_reset) ... ok
+test_seed (test_dice.Tests.test_seed) ... ok
+test_stats (test_dice.Tests.test_stats) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK
