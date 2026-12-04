@@ -2,13 +2,13 @@
 
 # Python GUI Projects
 
-### 30-Project Learning Series · 13 Projects Available
+### 30-Project Learning Series · 14 Projects Available
 
 **Learn Python through practical, beginner-friendly desktop applications built with Python and Kivy.**
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
-[![Available](https://img.shields.io/badge/Available-13_Projects-2563EB?style=for-the-badge)](#project-collection)
+[![Available](https://img.shields.io/badge/Available-14_Projects-2563EB?style=for-the-badge)](#project-collection)
 [![Goal](https://img.shields.io/badge/Series_Goal-30_Projects-7C3AED?style=for-the-badge)](#project-roadmap)
 [![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
 
@@ -24,7 +24,7 @@
 
 **Python GUI Projects** is an ongoing series of small graphical applications created to practice Python fundamentals, application logic, input validation, user interfaces and local data storage.
 
-The repository currently includes **thirteen source-ready projects**, each with a dedicated folder and documentation. The long-term goal is to build **30 projects**, not to claim that all 30 are complete.
+The repository currently includes **fourteen source-ready projects**, each with a dedicated folder and documentation. The long-term goal is to build **30 projects**, not to claim that all 30 are complete.
 
 The projects primarily use **Kivy** for their GUI. Where provided, application logic is kept separate from UI code and accompanied by unit tests. Individual projects include Windows executable and Android APK **build configurations or scripts**, but compiled binaries are not included in this repository.
 
@@ -53,6 +53,7 @@ The projects primarily use **Kivy** for their GUI. Where provided, application l
 | 11 | **Smart Contact Book** | Add/edit/delete contacts, search, favorites, CSV export | [View project](11-Smart-Contact-Book/) |
 | 12 | **Smart Notepad** | Note editor, autosave, light/dark themes, word stats | [View project](12-Smart-Notepad/) |
 | 13 | **Smart Dice Simulator** | D4–D20 dice, graphical D6 pips, stats & roll history | [View project](13-Smart-Dice-Simulator/) |
+| 14 | **Smart Age Calculator** | Exact age, birthday countdown, weekday, copy & reset | [View project](14-Smart-Age-Calculator/) |
 
 ## Project Showcase
 
@@ -170,6 +171,16 @@ The following source-based UI previews illustrate the current application design
 | --- | --- |
 | <img src="13-Smart-Dice-Simulator/screenshots/default-screen.png" alt="Default GUI screen" width="340"> | <img src="13-Smart-Dice-Simulator/screenshots/rolled-screen.png" alt="Rolled dice GUI screen" width="340"> |
 
+### 14 — Smart Age Calculator
+
+[Documentation](14-Smart-Age-Calculator/README.md) · [Source code](14-Smart-Age-Calculator/main.py)
+
+*Real GUI output screenshots captured from the running Kivy application:*
+
+| Default screen | Result screen |
+| --- | --- |
+| <img src="14-Smart-Age-Calculator/screenshots/default-screen.png" alt="Default GUI screen" width="340"> | <img src="14-Smart-Age-Calculator/screenshots/result-screen.png" alt="Calculated age GUI screen" width="340"> |
+
 ## Quick Start
 
 ### Requirements
@@ -244,6 +255,7 @@ Python-GUI-Projects/
 ├── 11-Smart-Contact-Book/
 ├── 12-Smart-Notepad/
 ├── 13-Smart-Dice-Simulator/
+├── 14-Smart-Age-Calculator/
 ├── LICENSE
 └── README.md
 ```
@@ -266,9 +278,9 @@ Project-Name/
 
 ## Project Roadmap
 
-<kbd>13 / 30 source-ready projects</kbd>
+<kbd>14 / 30 source-ready projects</kbd>
 
-The collection is planned as a **30-project series**. Projects 01–13 are present in the tracked repository; future entries are not represented as finished work.
+The collection is planned as a **30-project series**. Projects 01–14 are present in the tracked repository; future entries are not represented as finished work.
 
 Upcoming projects will continue the same learning-first approach: practical Python applications, clean UI, maintainable logic, meaningful documentation and tests where applicable.
 

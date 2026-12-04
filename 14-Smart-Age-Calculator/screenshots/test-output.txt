@@ -1,0 +1,12 @@
+test_countdown (test_age.AgeTests.test_countdown) ... ok
+test_exact (test_age.AgeTests.test_exact) ... ok
+test_future (test_age.AgeTests.test_future) ... ok
+test_hours (test_age.AgeTests.test_hours) ... ok
+test_leap (test_age.AgeTests.test_leap) ... ok
+test_month_end (test_age.AgeTests.test_month_end) ... ok
+test_same (test_age.AgeTests.test_same) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
