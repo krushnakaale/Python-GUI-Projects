@@ -1,0 +1,9 @@
+SMART EXPENSE TRACKER — actual logic execution
+Income, expenses, balance: 5000 1000 4000
+Category totals:
+Food: INR 150
+Travel: INR 0
+Shopping: INR 0
+Education: INR 850
+Bills: INR 0
+Other: INR 0

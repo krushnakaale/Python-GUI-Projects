@@ -1,0 +1,13 @@
+test_category (test_expense.Tests.test_category) ... ok
+test_delete (test_expense.Tests.test_delete) ... ok
+test_edit (test_expense.Tests.test_edit) ... ok
+test_export (test_expense.Tests.test_export) ... ok
+test_filter (test_expense.Tests.test_filter) ... ok
+test_invalid (test_expense.Tests.test_invalid) ... ok
+test_save (test_expense.Tests.test_save) ... ok
+test_summary (test_expense.Tests.test_summary) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.007s
+
+OK
