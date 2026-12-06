@@ -1,0 +1,12 @@
+test_accuracy (test_typing.Tests.test_accuracy) ... ok
+test_corrupt (test_typing.Tests.test_corrupt) ... ok
+test_empty (test_typing.Tests.test_empty) ... ok
+test_errors (test_typing.Tests.test_errors) ... ok
+test_history (test_typing.Tests.test_history) ... ok
+test_passages (test_typing.Tests.test_passages) ... ok
+test_perfect (test_typing.Tests.test_perfect) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK

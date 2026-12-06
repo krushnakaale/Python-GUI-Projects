@@ -1,0 +1,8 @@
+SMART TYPING TESTER | Actual Python logic output
+Target: Practice makes progress.
+Typed:  Practice makes progresx.
+Elapsed: 15 seconds
+wpm: 18.4
+accuracy: 95.8
+correct: 23
+incorrect: 1
