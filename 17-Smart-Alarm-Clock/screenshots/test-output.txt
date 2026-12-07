@@ -1,0 +1,12 @@
+test_daily (test_alarm.TestAlarm.test_daily) ... ok
+test_delete (test_alarm.TestAlarm.test_delete) ... ok
+test_due_once (test_alarm.TestAlarm.test_due_once) ... ok
+test_invalid (test_alarm.TestAlarm.test_invalid) ... ok
+test_save (test_alarm.TestAlarm.test_save) ... ok
+test_snooze (test_alarm.TestAlarm.test_snooze) ... ok
+test_toggle (test_alarm.TestAlarm.test_toggle) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.008s
+
+OK
