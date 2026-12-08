@@ -2,13 +2,13 @@
 
 # Python GUI Projects
 
-### 30-Project Learning Series · 17 Projects Available
+### 30-Project Learning Series · 18 Projects Available
 
 **Learn Python through practical, beginner-friendly desktop applications built with Python and Kivy.**
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
-[![Available](https://img.shields.io/badge/Available-17_Projects-2563EB?style=for-the-badge)](#project-collection)
+[![Available](https://img.shields.io/badge/Available-18_Projects-2563EB?style=for-the-badge)](#project-collection)
 [![Goal](https://img.shields.io/badge/Series_Goal-30_Projects-7C3AED?style=for-the-badge)](#project-roadmap)
 [![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
 
@@ -24,7 +24,7 @@
 
 **Python GUI Projects** is an ongoing series of small graphical applications created to practice Python fundamentals, application logic, input validation, user interfaces and local data storage.
 
-The repository currently includes **seventeen source-ready projects**, each with a dedicated folder and documentation. The long-term goal is to build **30 projects**, not to claim that all 30 are complete.
+The repository currently includes **eighteen source-ready projects**, each with a dedicated folder and documentation. The long-term goal is to build **30 projects**, not to claim that all 30 are complete.
 
 The projects primarily use **Kivy** for their GUI. Where provided, application logic is kept separate from UI code and accompanied by unit tests. Individual projects include Windows executable and Android APK **build configurations or scripts**, but compiled binaries are not included in this repository.
 
@@ -57,6 +57,7 @@ The projects primarily use **Kivy** for their GUI. Where provided, application l
 | 15 | **Smart Typing Speed Tester** | Timed typing tests, live WPM, accuracy & history | [View project](15-Smart-Typing-Tester/) |
 | 16 | **Smart Expense Tracker** | Income, expenses, category bars, month filter, CSV export | [View project](16-Smart-Expense-Tracker/) |
 | 17 | **Smart Alarm Clock** | Daily alarms, live clock, toggle/delete, 5-min snooze, WAV alert | [View project](17-Smart-Alarm-Clock/) |
+| 18 | **Voice Studio (Smart TTS)** | Text-to-speech, voice selector, speed/pitch controls, copy & stop | [View project](18-Smart-TTS/) |
 
 ## Project Showcase
 
@@ -214,6 +215,16 @@ The following source-based UI previews illustrate the current application design
 | --- | --- |
 | <img src="17-Smart-Alarm-Clock/screenshots/actual-output.png" alt="Actual logic execution output" width="340"> | <img src="17-Smart-Alarm-Clock/screenshots/test-output.png" alt="Unit test execution output" width="340"> |
 
+### 18 — Voice Studio (Smart Text-to-Speech)
+
+[Documentation](18-Smart-TTS/README.md) · [Source code](18-Smart-TTS/main.py)
+
+*Actual Python logic execution and unit test output:*
+
+| Logic execution output | Unit test output |
+| --- | --- |
+| <img src="18-Smart-TTS/screenshots/actual-output.png" alt="Actual logic execution output" width="340"> | <img src="18-Smart-TTS/screenshots/test-output.png" alt="Unit test execution output" width="340"> |
+
 ## Quick Start
 
 ### Requirements
@@ -292,6 +303,7 @@ Python-GUI-Projects/
 ├── 15-Smart-Typing-Tester/
 ├── 16-Smart-Expense-Tracker/
 ├── 17-Smart-Alarm-Clock/
+├── 18-Smart-TTS/
 ├── LICENSE
 └── README.md
 ```
@@ -314,9 +326,9 @@ Project-Name/
 
 ## Project Roadmap
 
-<kbd>17 / 30 source-ready projects</kbd>
+<kbd>18 / 30 source-ready projects</kbd>
 
-The collection is planned as a **30-project series**. Projects 01–17 are present in the tracked repository; future entries are not represented as finished work.
+The collection is planned as a **30-project series**. Projects 01–18 are present in the tracked repository; future entries are not represented as finished work.
 
 Upcoming projects will continue the same learning-first approach: practical Python applications, clean UI, maintainable logic, meaningful documentation and tests where applicable.
 

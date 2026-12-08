@@ -1,0 +1,5 @@
+VOICE STUDIO | Logic demonstration
+Text: Welcome to Voice Studio.
+Speed: 160
+Pitch: 1.0
+Words / characters: (4, 24)

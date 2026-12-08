@@ -1,0 +1,12 @@
+test_counts (test_speech.Tests.test_counts) ... ok
+test_empty (test_speech.Tests.test_empty) ... ok
+test_length (test_speech.Tests.test_length) ... ok
+test_pitch (test_speech.Tests.test_pitch) ... ok
+test_speed (test_speech.Tests.test_speed) ... ok
+test_trim (test_speech.Tests.test_trim) ... ok
+test_unicode (test_speech.Tests.test_unicode) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
