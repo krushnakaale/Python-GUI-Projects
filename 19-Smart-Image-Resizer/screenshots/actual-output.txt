@@ -1,0 +1,4 @@
+Original: 800 x 480 PNG
+Resized: 400 x 240 JPEG
+Original bytes: 10639
+Output bytes: 10120

@@ -1,0 +1,12 @@
+test_exact (test_image.Tests.test_exact) ... ok
+test_formats (test_image.Tests.test_formats) ... ok
+test_invalid (test_image.Tests.test_invalid) ... ok
+test_limit (test_image.Tests.test_limit) ... ok
+test_overwrite (test_image.Tests.test_overwrite) ... ok
+test_quality (test_image.Tests.test_quality) ... ok
+test_ratio (test_image.Tests.test_ratio) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.014s
+
+OK
