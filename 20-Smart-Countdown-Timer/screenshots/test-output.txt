@@ -1,0 +1,12 @@
+test_finish (test_timer.Tests.test_finish) ... ok
+test_format (test_timer.Tests.test_format) ... ok
+test_invalid (test_timer.Tests.test_invalid) ... ok
+test_pause (test_timer.Tests.test_pause) ... ok
+test_reset (test_timer.Tests.test_reset) ... ok
+test_resume (test_timer.Tests.test_resume) ... ok
+test_start (test_timer.Tests.test_start) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

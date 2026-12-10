@@ -1,0 +1,5 @@
+TIME STUDIO | Executed logic demo
+Start: 00:25:00
+After 60 seconds: 00:24:00
+Paused: 00:24:00
+Completed: 00:00:00
