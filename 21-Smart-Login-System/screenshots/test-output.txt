@@ -1,0 +1,13 @@
+test_change (test_auth.Tests.test_change) ... ok
+test_duplicate (test_auth.Tests.test_duplicate) ... ok
+test_email (test_auth.Tests.test_email) ... ok
+test_login (test_auth.Tests.test_login) ... ok
+test_salt (test_auth.Tests.test_salt) ... ok
+test_short (test_auth.Tests.test_short) ... ok
+test_sql_input (test_auth.Tests.test_sql_input) ... ok
+test_wrong (test_auth.Tests.test_wrong) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.516s
+
+OK

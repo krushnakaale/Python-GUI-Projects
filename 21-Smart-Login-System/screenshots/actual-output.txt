@@ -1,0 +1,4 @@
+Registration: successful
+Login: ('demo', 'demo@example.com')
+Wrong password rejected: True
+New password accepted: True

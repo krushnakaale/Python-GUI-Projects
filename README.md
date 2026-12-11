@@ -2,13 +2,13 @@
 
 # Python GUI Projects
 
-### 30-Project Learning Series · 20 Projects Available
+### 30-Project Learning Series · 21 Projects Available
 
 **Learn Python through practical, beginner-friendly desktop applications built with Python and Kivy.**
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
-[![Available](https://img.shields.io/badge/Available-20_Projects-2563EB?style=for-the-badge)](#project-collection)
+[![Available](https://img.shields.io/badge/Available-21_Projects-2563EB?style=for-the-badge)](#project-collection)
 [![Goal](https://img.shields.io/badge/Series_Goal-30_Projects-7C3AED?style=for-the-badge)](#project-roadmap)
 [![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
 
@@ -24,7 +24,7 @@
 
 **Python GUI Projects** is an ongoing series of small graphical applications created to practice Python fundamentals, application logic, input validation, user interfaces and local data storage.
 
-The repository currently includes **twenty source-ready projects**, each with a dedicated folder and documentation. The long-term goal is to build **30 projects**, not to claim that all 30 are complete.
+The repository currently includes **twenty-one source-ready projects**, each with a dedicated folder and documentation. The long-term goal is to build **30 projects**, not to claim that all 30 are complete.
 
 The projects primarily use **Kivy** for their GUI. Where provided, application logic is kept separate from UI code and accompanied by unit tests. Individual projects include Windows executable and Android APK **build configurations or scripts**, but compiled binaries are not included in this repository.
 
@@ -60,6 +60,7 @@ The projects primarily use **Kivy** for their GUI. Where provided, application l
 | 18 | **Voice Studio (Smart TTS)** | Text-to-speech, voice selector, speed/pitch controls, copy & stop | [View project](18-Smart-TTS/) |
 | 19 | **Pixel Studio (Smart Image Resizer)** | Resize, aspect ratio, % scale, PNG/JPG/WEBP conversion & preview | [View project](19-Smart-Image-Resizer/) |
 | 20 | **Time Studio (Smart Countdown Timer)** | Circular progress ring, presets, pause/resume, WAV alert & history | [View project](20-Smart-Countdown-Timer/) |
+| 21 | **Auth Studio (Smart Login System)** | SQLite auth, PBKDF2 hashing, register, profile & password change | [View project](21-Smart-Login-System/) |
 
 ## Project Showcase
 
@@ -247,6 +248,16 @@ The following source-based UI previews illustrate the current application design
 | --- | --- |
 | <img src="20-Smart-Countdown-Timer/screenshots/default-screen.png" alt="Default GUI screen" width="340"> | <img src="20-Smart-Countdown-Timer/screenshots/running-screen.png" alt="Running countdown timer GUI screen" width="340"> |
 
+### 21 — Auth Studio (Smart Login System)
+
+[Documentation](21-Smart-Login-System/README.md) · [Source code](21-Smart-Login-System/main.py)
+
+*Real GUI output screenshots captured from the running Kivy application:*
+
+| Default login screen | Workspace screen |
+| --- | --- |
+| <img src="21-Smart-Login-System/screenshots/default-screen.png" alt="Default login GUI screen" width="340"> | <img src="21-Smart-Login-System/screenshots/profile-screen.png" alt="Authenticated workspace GUI screen" width="340"> |
+
 ## Quick Start
 
 ### Requirements
@@ -328,6 +339,7 @@ Python-GUI-Projects/
 ├── 18-Smart-TTS/
 ├── 19-Smart-Image-Resizer/
 ├── 20-Smart-Countdown-Timer/
+├── 21-Smart-Login-System/
 ├── LICENSE
 └── README.md
 ```
@@ -350,9 +362,9 @@ Project-Name/
 
 ## Project Roadmap
 
-<kbd>20 / 30 source-ready projects</kbd>
+<kbd>21 / 30 source-ready projects</kbd>
 
-The collection is planned as a **30-project series**. Projects 01–20 are present in the tracked repository; future entries are not represented as finished work.
+The collection is planned as a **30-project series**. Projects 01–21 are present in the tracked repository; future entries are not represented as finished work.
 
 Upcoming projects will continue the same learning-first approach: practical Python applications, clean UI, maintainable logic, meaningful documentation and tests where applicable.
 

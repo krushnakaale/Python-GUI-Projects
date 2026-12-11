@@ -1,0 +1,8 @@
+.venv*/
+.buildozer/
+__pycache__/
+*.sqlite3
+*.spec.bak
+build/
+dist/
+bin/
