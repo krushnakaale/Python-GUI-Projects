@@ -1,0 +1,13 @@
+test_delete (test_library.Tests.test_delete) ... ok
+test_due (test_library.Tests.test_due) ... ok
+test_edit (test_library.Tests.test_edit) ... ok
+test_invalid_member (test_library.Tests.test_invalid_member) ... ok
+test_issue (test_library.Tests.test_issue) ... ok
+test_return (test_library.Tests.test_return) ... ok
+test_search (test_library.Tests.test_search) ... ok
+test_unavailable (test_library.Tests.test_unavailable) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK
