@@ -1,0 +1,10 @@
+FILE STUDIO | Executed logic demo
+Input: five synthetic sample files
+Code: app.py
+Archives: backup.zip
+Audio: music.mp3
+Documents: notes.txt
+Images: photo.png
+Copied: 5 files
+Originals retained: True
+Undo completed successfully

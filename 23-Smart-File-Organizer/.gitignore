@@ -1,0 +1,8 @@
+.venv*/
+.buildozer/
+__pycache__/
+build/
+bin/
+*.spec.bak
+.file-studio.json
+Organized/

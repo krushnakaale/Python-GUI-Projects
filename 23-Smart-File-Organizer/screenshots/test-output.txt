@@ -1,0 +1,13 @@
+test_category (test_organizer.Tests.test_category) ... ok
+test_changed_output (test_organizer.Tests.test_changed_output) ... ok
+test_collision (test_organizer.Tests.test_collision) ... ok
+test_copy (test_organizer.Tests.test_copy) ... ok
+test_copy_undo (test_organizer.Tests.test_copy_undo) ... ok
+test_move_undo (test_organizer.Tests.test_move_undo) ... ok
+test_scan (test_organizer.Tests.test_scan) ... ok
+test_unknown (test_organizer.Tests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.011s
+
+OK
