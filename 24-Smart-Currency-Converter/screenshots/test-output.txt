@@ -1,0 +1,12 @@
+test_cache (test_currency.Tests.test_cache) ... ok
+test_cross (test_currency.Tests.test_cross) ... ok
+test_invalid (test_currency.Tests.test_invalid) ... ok
+test_reverse (test_currency.Tests.test_reverse) ... ok
+test_same (test_currency.Tests.test_same) ... ok
+test_unknown (test_currency.Tests.test_unknown) ... ok
+test_usd_inr (test_currency.Tests.test_usd_inr) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK

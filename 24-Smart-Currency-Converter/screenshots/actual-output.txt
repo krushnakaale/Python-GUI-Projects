@@ -1,0 +1,7 @@
+CURRENCY STUDIO | EXECUTED DEMO
+Illustrative sample rates (not live)
+
+100 USD = 8300.00 INR
+83 INR = 1.00 USD
+92 EUR = 15000.00 JPY
+50 GBP = 232.44 AED
