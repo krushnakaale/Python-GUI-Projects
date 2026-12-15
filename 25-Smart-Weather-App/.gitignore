@@ -1,0 +1,7 @@
+.venv*/
+.buildozer/
+__pycache__/
+*.pyc
+*.spec.bak
+bin/
+build/

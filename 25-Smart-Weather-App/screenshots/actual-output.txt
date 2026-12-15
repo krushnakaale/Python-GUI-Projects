@@ -1,0 +1,15 @@
+SYNTHETIC DATA - NOT LIVE WEATHER
+Nagpur (synthetic test fixture)
+Observed: 2026-01-01T12:00 (local)
+24.0 °C | Clear
+Feels like 25.0 °C
+Humidity 45% | Wind 12 km/h
+
+7-DAY FORECAST
+2026-01-01 | Clear | 15.0 °C / 27.0 °C
+2026-01-02 | Partly cloudy | 15.0 °C / 27.0 °C
+2026-01-03 | Partly cloudy | 15.0 °C / 27.0 °C
+2026-01-04 | Overcast | 15.0 °C / 27.0 °C
+2026-01-05 | Rain | 15.0 °C / 27.0 °C
+2026-01-06 | Clear | 15.0 °C / 27.0 °C
+2026-01-07 | Partly cloudy | 15.0 °C / 27.0 °C

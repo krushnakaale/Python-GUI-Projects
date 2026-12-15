@@ -1,0 +1,13 @@
+test_cache (test_weather.Tests.test_cache) ... ok
+test_celsius (test_weather.Tests.test_celsius) ... ok
+test_clear (test_weather.Tests.test_clear) ... ok
+test_empty (test_weather.Tests.test_empty) ... ok
+test_fahrenheit (test_weather.Tests.test_fahrenheit) ... ok
+test_rain (test_weather.Tests.test_rain) ... ok
+test_search (test_weather.Tests.test_search) ... ok
+test_unknown (test_weather.Tests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK
