@@ -1,0 +1,4 @@
+demo@example.com | Valid format | Unique
+wrong-address | Invalid format | Unique
+demo@EXAMPLE.COM | Valid format | Duplicate
+a+b@example.org | Valid format | Unique

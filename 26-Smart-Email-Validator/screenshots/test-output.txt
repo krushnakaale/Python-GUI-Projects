@@ -1,0 +1,13 @@
+test_domain (test_email.Tests.test_domain) ... ok
+test_dots (test_email.Tests.test_dots) ... ok
+test_duplicate (test_email.Tests.test_duplicate) ... ok
+test_export (test_email.Tests.test_export) ... ok
+test_missing (test_email.Tests.test_missing) ... ok
+test_plus (test_email.Tests.test_plus) ... ok
+test_space (test_email.Tests.test_space) ... ok
+test_valid (test_email.Tests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
