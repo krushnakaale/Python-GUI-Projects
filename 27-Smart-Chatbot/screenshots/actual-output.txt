@@ -1,0 +1,15 @@
+You: Hello
+Bot: Hello! How can I help you?
+
+You: What is Python?
+Bot: Python is a general-purpose programming language.
+
+You: Explain loops
+Bot: Loops repeat instructions. Python supports for and while loops.
+
+You: xyz
+Bot: I do not know that yet. Try Python, variables, loops, functions, date or time.
+
+You: Thanks
+Bot: You are welcome!
+

@@ -2,13 +2,13 @@
 
 # Python GUI Projects
 
-### 30-Project Learning Series · 26 Projects Available
+### 30-Project Learning Series · 27 Projects Available
 
 **Learn Python through practical, beginner-friendly desktop applications built with Python and Kivy.**
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
-[![Available](https://img.shields.io/badge/Available-26_Projects-2563EB?style=for-the-badge)](#project-collection)
+[![Available](https://img.shields.io/badge/Available-27_Projects-2563EB?style=for-the-badge)](#project-collection)
 [![Goal](https://img.shields.io/badge/Series_Goal-30_Projects-7C3AED?style=for-the-badge)](#project-roadmap)
 [![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
 
@@ -24,7 +24,7 @@
 
 **Python GUI Projects** is an ongoing series of small graphical applications created to practice Python fundamentals, application logic, input validation, user interfaces and local data storage.
 
-The repository currently includes **twenty-six source-ready projects**, each with a dedicated folder and documentation. The long-term goal is to build **30 projects**, not to claim that all 30 are complete.
+The repository currently includes **twenty-seven source-ready projects**, each with a dedicated folder and documentation. The long-term goal is to build **30 projects**, not to claim that all 30 are complete.
 
 The projects primarily use **Kivy** for their GUI. Where provided, application logic is kept separate from UI code and accompanied by unit tests. Individual projects include Windows executable and Android APK **build configurations or scripts**, but compiled binaries are not included in this repository.
 
@@ -66,6 +66,7 @@ The projects primarily use **Kivy** for their GUI. Where provided, application l
 | 24 | **Currency Studio (Smart Currency Converter)** | Decimal conversion, swap, online rate cache & 50-entry history | [View project](24-Smart-Currency-Converter/) |
 | 25 | **Weather Studio (Smart Weather App)** | City search, current weather, 7-day forecast, °C/°F & cache | [View project](25-Smart-Weather-App/) |
 | 26 | **Email Studio (Smart Email Validator)** | Bulk syntax checks, duplicate detection, MX lookup & CSV export | [View project](26-Smart-Email-Validator/) |
+| 27 | **Chat Studio (Smart Chatbot)** | Offline rule-based replies, quick prompts & JSON chat history | [View project](27-Smart-Chatbot/) |
 
 ## Project Showcase
 
@@ -313,6 +314,16 @@ The following source-based UI previews illustrate the current application design
 | --- | --- |
 | <img src="26-Smart-Email-Validator/screenshots/default-screen.png" alt="Default GUI screen" width="340"> | <img src="26-Smart-Email-Validator/screenshots/validated-screen.png" alt="Validated email results GUI screen" width="340"> |
 
+### 27 — Chat Studio (Smart Chatbot)
+
+[Documentation](27-Smart-Chatbot/README.md) · [Source code](27-Smart-Chatbot/main.py)
+
+*Real GUI output screenshots captured from the running Kivy application:*
+
+| Default screen | Active chat screen |
+| --- | --- |
+| <img src="27-Smart-Chatbot/screenshots/default-screen.png" alt="Default GUI screen" width="340"> | <img src="27-Smart-Chatbot/screenshots/chat-screen.png" alt="Active chat conversation GUI screen" width="340"> |
+
 ## Quick Start
 
 ### Requirements
@@ -400,6 +411,7 @@ Python-GUI-Projects/
 ├── 24-Smart-Currency-Converter/
 ├── 25-Smart-Weather-App/
 ├── 26-Smart-Email-Validator/
+├── 27-Smart-Chatbot/
 ├── LICENSE
 └── README.md
 ```
@@ -422,9 +434,9 @@ Project-Name/
 
 ## Project Roadmap
 
-<kbd>26 / 30 source-ready projects</kbd>
+<kbd>27 / 30 source-ready projects</kbd>
 
-The collection is planned as a **30-project series**. Projects 01–26 are present in the tracked repository; future entries are not represented as finished work.
+The collection is planned as a **30-project series**. Projects 01–27 are present in the tracked repository; future entries are not represented as finished work.
 
 Upcoming projects will continue the same learning-first approach: practical Python applications, clean UI, maintainable logic, meaningful documentation and tests where applicable.
 
