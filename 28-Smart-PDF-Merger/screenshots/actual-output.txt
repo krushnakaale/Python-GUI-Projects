@@ -1,0 +1,4 @@
+notes.pdf : 2 pages
+assignment.pdf : 3 pages
+Merged pages: 5
+Output verified: 5

@@ -1,0 +1,16 @@
+test_count (test_pdf.Tests.test_count) ... ok
+test_empty (test_pdf.Tests.test_empty) ... ok
+test_encrypted (test_pdf.Tests.test_encrypted) ... ok
+test_existing (test_pdf.Tests.test_existing) ... ok
+test_invalid (test_pdf.Tests.test_invalid) ... invalid pdf header: b'bad'
+EOF marker not found
+EOF marker not found
+ok
+test_merge (test_pdf.Tests.test_merge) ... ok
+test_order (test_pdf.Tests.test_order) ... ok
+test_same (test_pdf.Tests.test_same) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.021s
+
+OK

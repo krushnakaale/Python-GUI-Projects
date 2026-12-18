@@ -1,0 +1,6 @@
+__pycache__/
+.venv*/
+.buildozer/
+bin/
+*.exe
+*.apk
