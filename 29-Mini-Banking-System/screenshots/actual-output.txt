@@ -1,0 +1,5 @@
+000001 | Demo A | INR 3250.00
+000002 | Demo B | INR 1000.00
+Transfer out: INR -1000.00
+Withdrawal: INR -750.00
+Deposit: INR +5000.00

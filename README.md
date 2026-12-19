@@ -2,13 +2,13 @@
 
 # Python GUI Projects
 
-### 30-Project Learning Series · 28 Projects Available
+### 30-Project Learning Series · 29 Projects Available
 
 **Learn Python through practical, beginner-friendly desktop applications built with Python and Kivy.**
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Kivy](https://img.shields.io/badge/Kivy-GUI-2E8B57?style=for-the-badge)](https://kivy.org/)
-[![Available](https://img.shields.io/badge/Available-28_Projects-2563EB?style=for-the-badge)](#project-collection)
+[![Available](https://img.shields.io/badge/Available-29_Projects-2563EB?style=for-the-badge)](#project-collection)
 [![Goal](https://img.shields.io/badge/Series_Goal-30_Projects-7C3AED?style=for-the-badge)](#project-roadmap)
 [![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
 
@@ -24,7 +24,7 @@
 
 **Python GUI Projects** is an ongoing series of small graphical applications created to practice Python fundamentals, application logic, input validation, user interfaces and local data storage.
 
-The repository currently includes **twenty-eight source-ready projects**, each with a dedicated folder and documentation. The long-term goal is to build **30 projects**, not to claim that all 30 are complete.
+The repository currently includes **twenty-nine source-ready projects**, each with a dedicated folder and documentation. The long-term goal is to build **30 projects**, not to claim that all 30 are complete.
 
 The projects primarily use **Kivy** for their GUI. Where provided, application logic is kept separate from UI code and accompanied by unit tests. Individual projects include Windows executable and Android APK **build configurations or scripts**, but compiled binaries are not included in this repository.
 
@@ -68,6 +68,7 @@ The projects primarily use **Kivy** for their GUI. Where provided, application l
 | 26 | **Email Studio (Smart Email Validator)** | Bulk syntax checks, duplicate detection, MX lookup & CSV export | [View project](26-Smart-Email-Validator/) |
 | 27 | **Chat Studio (Smart Chatbot)** | Offline rule-based replies, quick prompts & JSON chat history | [View project](27-Smart-Chatbot/) |
 | 28 | **PDF Studio (Smart PDF Merger)** | Multi-select PDFs, Up/Down reorder, remove & safe merge | [View project](28-Smart-PDF-Merger/) |
+| 29 | **Bank Studio (Mini Banking System)** | Virtual accounts, deposit/withdraw, transfers & SQLite ledger | [View project](29-Mini-Banking-System/) |
 
 ## Project Showcase
 
@@ -335,6 +336,16 @@ The following source-based UI previews illustrate the current application design
 | --- | --- |
 | <img src="28-Smart-PDF-Merger/screenshots/default-screen.png" alt="Default GUI screen" width="340"> | <img src="28-Smart-PDF-Merger/screenshots/merged-screen.png" alt="Merged PDF GUI screen" width="340"> |
 
+### 29 — Bank Studio (Mini Banking System)
+
+[Documentation](29-Mini-Banking-System/README.md) · [Source code](29-Mini-Banking-System/main.py)
+
+*Real GUI output screenshots captured from the running Kivy application:*
+
+| Default screen | Accounts & transactions screen |
+| --- | --- |
+| <img src="29-Mini-Banking-System/screenshots/default-screen.png" alt="Default GUI screen" width="340"> | <img src="29-Mini-Banking-System/screenshots/accounts-screen.png" alt="Accounts and transactions GUI screen" width="340"> |
+
 ## Quick Start
 
 ### Requirements
@@ -424,6 +435,7 @@ Python-GUI-Projects/
 ├── 26-Smart-Email-Validator/
 ├── 27-Smart-Chatbot/
 ├── 28-Smart-PDF-Merger/
+├── 29-Mini-Banking-System/
 ├── LICENSE
 └── README.md
 ```
@@ -446,9 +458,9 @@ Project-Name/
 
 ## Project Roadmap
 
-<kbd>28 / 30 source-ready projects</kbd>
+<kbd>29 / 30 source-ready projects</kbd>
 
-The collection is planned as a **30-project series**. Projects 01–28 are present in the tracked repository; future entries are not represented as finished work.
+The collection is planned as a **30-project series**. Projects 01–29 are present in the tracked repository; future entries are not represented as finished work.
 
 Upcoming projects will continue the same learning-first approach: practical Python applications, clean UI, maintainable logic, meaningful documentation and tests where applicable.
 

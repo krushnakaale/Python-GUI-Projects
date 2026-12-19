@@ -1,0 +1,13 @@
+test_create (test_bank.Tests.test_create) ... ok
+test_deposit (test_bank.Tests.test_deposit) ... ok
+test_history (test_bank.Tests.test_history) ... ok
+test_insufficient (test_bank.Tests.test_insufficient) ... ok
+test_invalid (test_bank.Tests.test_invalid) ... ok
+test_rollback (test_bank.Tests.test_rollback) ... ok
+test_transfer (test_bank.Tests.test_transfer) ... ok
+test_withdraw (test_bank.Tests.test_withdraw) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.008s
+
+OK
